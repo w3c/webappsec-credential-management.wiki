@@ -70,4 +70,4 @@ TAG review requires filling a [Security and Privacy questionnaire](https://w3cta
 
 18. How does your feature handle non-"fully active" documents?
 
-    No information is shared with the website until the user consents, so that can't happen if the document is not fully active. In practice, a `navigator.credentials.get()` will be paused with the promise remaining unresolved, and may be resumed if the document becomes fully active again.
+    No information is shared with the website until the user consents, so that can't happen if the document is not fully active. In practice, a `navigator.credentials.get()` request will be paused with the promise remaining unresolved, and may be resumed if the document becomes fully active again.
