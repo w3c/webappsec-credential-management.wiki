@@ -6,7 +6,7 @@ TAG review requires filling a [Security and Privacy questionnaire](https://w3cta
 
 2. Do features in your specification expose the minimum amount of information necessary to enable their intended uses?
 
-   Yes -- there is a check in place to avoid revealing to the website that the user does not have credentials for it.
+   No additional information is exposed by Conditional Mediation that wasn't already exposed by `required` mediation. There is a check in place to avoid revealing to the website that the user does not have credentials for it.
 
 3. How do the features in your specification deal with personal information, personally-identifiable information (PII), or information derived from them?
 
